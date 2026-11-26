@@ -1,0 +1,61 @@
+{
+    "generatedAt":  "2026-11-26T18:19:51Z",
+    "files":  [
+                  {
+                      "path":  "mods/architectury-13.0.12-fabric.jar",
+                      "size":  600949,
+                      "sha256":  "6caac47b3cdae0bcc6ccfbe31dbecc87dab5f43ac461a87f21c63498e8e90ca5"
+                  },
+                  {
+                      "path":  "mods/balm-fabric-1.21.1-21.0.67.jar",
+                      "size":  808190,
+                      "sha256":  "8384e1df572784dc969802cc75dd28a1c8f194bb2cb17aef4271c564e59b6d61"
+                  },
+                  {
+                      "path":  "mods/cloth-config-15.0.140-fabric.jar",
+                      "size":  1157166,
+                      "sha256":  "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f"
+                  },
+                  {
+                      "path":  "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+                      "size":  139966403,
+                      "sha256":  "77c4866b2e4c38afb488ed09b62ffd2729ce291dc793fca9c055c087f0b03978",
+                      "url":  "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar"
+                  },
+                  {
+                      "path":  "mods/Cobbreeding-fabric-2.4.1.jar",
+                      "size":  477771,
+                      "sha256":  "25c512ea59891c5873e54c4606e71324314017eb9233d670ae23d0f12fb9f63d"
+                  },
+                  {
+                      "path":  "mods/fabric-api-0.116.18+1.21.1.jar",
+                      "size":  2453884,
+                      "sha256":  "1cb46442dda6d3be9979a2619610eb1c1f6641cd7ed7cb3eec058589ce9eed46"
+                  },
+                  {
+                      "path":  "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+                      "size":  8142878,
+                      "sha256":  "fbdbf5286ab9d65fedb49e6e01c15e338ae303eb7b9d8c7423d0a9bcfe526ef9"
+                  },
+                  {
+                      "path":  "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+                      "size":  633065,
+                      "sha256":  "2e3a8f0e3bda85a7d722720e7ce879cbd9d028d9395c6fc224d329b3c982d9b1"
+                  },
+                  {
+                      "path":  "mods/open-parties-and-claims-fabric-1.21.1-0.33.0.jar",
+                      "size":  1988229,
+                      "sha256":  "3035a8d59e537db9beb7ca2f3a3d0e4e43e4561e01e40d59ae694334b9ad6d42"
+                  },
+                  {
+                      "path":  "mods/veltamon-1.0.0.jar",
+                      "size":  32232,
+                      "sha256":  "706b871da1f351984c704875780cbdf287e501285dba047f38a578057224143f"
+                  },
+                  {
+                      "path":  "mods/waystones-fabric-1.21.1-21.1.47.jar",
+                      "size":  1284666,
+                      "sha256":  "382da289e85010fbed4d309d5c6a2fc7655fd85209867181e905d87c2812efbb"
+                  }
+              ]
+}
