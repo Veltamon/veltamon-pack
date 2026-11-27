@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-11-27T15:30:27Z",
+    "generatedAt":  "2026-11-27T15:52:40Z",
     "files":  [
                   {
                       "path":  "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
@@ -165,11 +165,6 @@
                       "path":  "mods/cobblemonarmory-1.5.4-fabric-1.21.1.jar",
                       "size":  920690,
                       "sha256":  "657e684836dc2aea6a947706a0b12eb94a99d07c1023099797d96ad12806577d"
-                  },
-                  {
-                      "path":  "mods/cobblemonboxlink-fabric-1.21.1-1.0.6.jar",
-                      "size":  56073,
-                      "sha256":  "3edc87470f160fb795c3b8949d58a7d242d656aac1acd34b8b694b0e3a29a4aa"
                   },
                   {
                       "path":  "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
