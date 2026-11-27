@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-11-27T15:52:40Z",
+    "generatedAt":  "2026-11-27T16:15:24Z",
     "files":  [
                   {
                       "path":  "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
@@ -231,11 +231,6 @@
                       "path":  "mods/Cobblepedia-Fabric-0.7.1.jar",
                       "size":  8276577,
                       "sha256":  "01b4bd3c1caffcb82aa509515bb21d84adffebed0ba2d4deadfa675c06768294"
-                  },
-                  {
-                      "path":  "mods/cobblestats-fabric-2.0.0+1.21.1.jar",
-                      "size":  110834,
-                      "sha256":  "9ea6784c1382a8b641a9416d6bfe9d62f95a53eccf1cfce4e7f9c31c7dee780f"
                   },
                   {
                       "path":  "mods/CobbleThemes-1.0.0.jar",
