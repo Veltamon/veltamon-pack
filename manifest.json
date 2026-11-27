@@ -1,10 +1,35 @@
 {
-    "generatedAt":  "2026-11-26T18:19:51Z",
+    "generatedAt":  "2026-11-27T15:30:27Z",
     "files":  [
+                  {
+                      "path":  "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
+                      "size":  1103673,
+                      "sha256":  "5edab210a283ac66ae1126adf8f43d7f30a8bdcf54ee5fafcf127ad5ddbb0a2a"
+                  },
+                  {
+                      "path":  "mods/appleskin-fabric-mc1.21-3.0.6.jar",
+                      "size":  1082585,
+                      "sha256":  "9a19cec1294b1bc708392a08e6926dcb85d7378ec5ad909a4b6fcb8bc3bfeaa2"
+                  },
                   {
                       "path":  "mods/architectury-13.0.12-fabric.jar",
                       "size":  600949,
                       "sha256":  "6caac47b3cdae0bcc6ccfbe31dbecc87dab5f43ac461a87f21c63498e8e90ca5"
+                  },
+                  {
+                      "path":  "mods/athena-fabric-1.21.1-4.0.6.jar",
+                      "size":  88425,
+                      "sha256":  "e17aad84c690ac4e46300a4180b3ae4077ffa4f526dbc82d117afbbff4ee83e4"
+                  },
+                  {
+                      "path":  "mods/ATM-x-MSD-v5.0.jar",
+                      "size":  7745957,
+                      "sha256":  "e8a06739e188aa517ccb8d86f4d5e41a0816a7244d5c17bfcb7c948232b0b42f"
+                  },
+                  {
+                      "path":  "mods/badgebox-fabric-1.3.0.jar",
+                      "size":  74534,
+                      "sha256":  "1c9a964eab0ed773842569d5de6d9e4b8c1aef4f99d672770290c191f33858a6"
                   },
                   {
                       "path":  "mods/balm-fabric-1.21.1-21.0.67.jar",
@@ -12,9 +37,139 @@
                       "sha256":  "8384e1df572784dc969802cc75dd28a1c8f194bb2cb17aef4271c564e59b6d61"
                   },
                   {
+                      "path":  "mods/beautify-3.7.0-fabric+1.21.1.jar",
+                      "size":  945126,
+                      "sha256":  "6c452ded4abd37e50d10309c328502356c7d6c46cd234afa67b62f596f8ca38c"
+                  },
+                  {
+                      "path":  "mods/bettermounthud-1.2.4.jar",
+                      "size":  21013,
+                      "sha256":  "5b410574728e30edc4732d3a4d4cfa7dfce954424a866459565acc6056d57547"
+                  },
+                  {
+                      "path":  "mods/BetterPingDisplay-Fabric-1.21.1-1.1.1.jar",
+                      "size":  14850,
+                      "sha256":  "6477ddd7bf15d4e09562f165e79359c9c8be058f9470ea61224111a6a6a5a0b0"
+                  },
+                  {
+                      "path":  "mods/BetterThirdPerson-Fabric-1.21-1.9.0.jar",
+                      "size":  52188,
+                      "sha256":  "f9ec9dc6508b20d32a3c770ecc77641e8f87c98e298d58e2757a6ef14abbb457"
+                  },
+                  {
+                      "path":  "mods/bookshelf-fabric-1.21.1-21.1.78.jar",
+                      "size":  322686,
+                      "sha256":  "21dc2d6b282663fd783295fb7de1858b416d80de62b16c6a33cc6591e750923f"
+                  },
+                  {
+                      "path":  "mods/catchindicator-fabric-3.1.1.jar",
+                      "size":  396924,
+                      "sha256":  "7a6f025a272d950846a782b2dbb9e24d76c37dbb4792b1adf0412c1d3bc0f335"
+                  },
+                  {
+                      "path":  "mods/catchrate-display-fabric-2.12.4.jar",
+                      "size":  305606,
+                      "sha256":  "bffb0e9cd2763aff7767b9bc32698d55489c62d55acd78cf2b7c6bdf1c6720dc"
+                  },
+                  {
+                      "path":  "mods/chatpatches-8.0-alpha.5+1.21.1-fabric.jar",
+                      "size":  1534362,
+                      "sha256":  "108ddaa27313cbe57e14315f6ec07b4cf3b3157e66afa0b14eace298eee0bf20"
+                  },
+                  {
                       "path":  "mods/cloth-config-15.0.140-fabric.jar",
                       "size":  1157166,
                       "sha256":  "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f"
+                  },
+                  {
+                      "path":  "mods/Clumps-fabric-1.21.1-19.0.0.1.jar",
+                      "size":  20723,
+                      "sha256":  "49e406cb2872e24a2d2dbe461b93f0c8fbee1748d14c2a941e54f785e3a1e1a7"
+                  },
+                  {
+                      "path":  "mods/cobble_contests_fabric-1.0.5.jar",
+                      "size":  768407,
+                      "sha256":  "b0a725918ade6c5eccf19747dd1b96c27d42331a584b454b85f9dfa3368f46e1"
+                  },
+                  {
+                      "path":  "mods/cobbleboss-6.0.0-fabric.jar",
+                      "size":  691570,
+                      "sha256":  "a4df1ba41334227fab754509908c74eedd956a97040b7a5898c7536907a48969"
+                  },
+                  {
+                      "path":  "mods/cobblecuisine-2.2.0-1.8.4-alpha1.jar",
+                      "size":  1191031,
+                      "sha256":  "34a4131de8398b783403941b90789b3711f90999b1268efa6df6fe836c7d72ce"
+                  },
+                  {
+                      "path":  "mods/cobbledex-1.21.1-fabric-1.3.0.jar",
+                      "size":  442584,
+                      "sha256":  "4d8c6309f7fd93c74e945d99d5bf0a863a23f5238ad97e7951753652c9b9a06e"
+                  },
+                  {
+                      "path":  "mods/cobbledex-rei-emi-jei-fabric-2.32.18.jar",
+                      "size":  8966384,
+                      "sha256":  "781cfe358047ac45c0215799d55cf83e35f5f0c78a90efe502582e5b2f7967c4"
+                  },
+                  {
+                      "path":  "mods/cobbledgacha-fabric-1.21.1-3.0.3.jar",
+                      "size":  1148291,
+                      "sha256":  "1eea99f3433331f667adac58af51401b9866cccaa30286dbd56031358f888838"
+                  },
+                  {
+                      "path":  "mods/CobbleDollars-fabric-2.0.0+Beta-5.1+1.21.1.jar",
+                      "size":  369528,
+                      "sha256":  "5d8690980ecc79b5f33005dd274d148d0b9b7713ff5e8223c7011aa8bb08401a"
+                  },
+                  {
+                      "path":  "mods/CobbleFurnies-fabric-1.2.jar",
+                      "size":  2337235,
+                      "sha256":  "c1230a58ca2369b973bfade68a0ffcac86ffcbf9dd2a845999ed8c5348bfef93"
+                  },
+                  {
+                      "path":  "mods/cobbleloots-fabric-1.21.1-2.5.0-alpha.3.jar",
+                      "size":  327640,
+                      "sha256":  "260b42fe2b69abaeb732a2004a62071824b646e830bb3b56f3666a6631d8cd67"
+                  },
+                  {
+                      "path":  "mods/cobblemarks+-1.2.2-release.jar",
+                      "size":  52062,
+                      "sha256":  "b340d66569a5cbe07d5914d309fd155c093fb49d454bd54af69e2f5613457c6c"
+                  },
+                  {
+                      "path":  "mods/cobblemon_battle_tower-fabric-1.11.24.jar",
+                      "size":  52073009,
+                      "sha256":  "e3ec368ad9f13def60f77407e9a88fc40576cc3ae36fa75795ed861220599c24"
+                  },
+                  {
+                      "path":  "mods/cobblemon_minimons-1.2.6.jar",
+                      "size":  472330,
+                      "sha256":  "515b30583657750a2c2bb90aa24196265ca93db4ed2a374e824a3e132c7036e7"
+                  },
+                  {
+                      "path":  "mods/cobblemon_party_extras-fabric-1.8.15.jar",
+                      "size":  394695,
+                      "sha256":  "02cb7394ea15e2bc3e303d077e156ff9daafa28cfbb242bad7958d62771a6af2"
+                  },
+                  {
+                      "path":  "mods/cobblemon-additions-4.1.6.jar",
+                      "size":  1961229,
+                      "sha256":  "c40eeee13943aa3b2ed532a25de5b55f5db4c76222e2a61c98d0bc35c028357d"
+                  },
+                  {
+                      "path":  "mods/cobblemonalphas-1.4.1.jar",
+                      "size":  510732,
+                      "sha256":  "c62be4d3ee441084a51b3cd6d6a40f2fd674f16c2412afbd328b0c50feac30d5"
+                  },
+                  {
+                      "path":  "mods/cobblemonarmory-1.5.4-fabric-1.21.1.jar",
+                      "size":  920690,
+                      "sha256":  "657e684836dc2aea6a947706a0b12eb94a99d07c1023099797d96ad12806577d"
+                  },
+                  {
+                      "path":  "mods/cobblemonboxlink-fabric-1.21.1-1.0.6.jar",
+                      "size":  56073,
+                      "sha256":  "3edc87470f160fb795c3b8949d58a7d242d656aac1acd34b8b694b0e3a29a4aa"
                   },
                   {
                       "path":  "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
@@ -23,9 +178,150 @@
                       "url":  "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar"
                   },
                   {
+                      "path":  "mods/cobblemon-journey-mounts-1.7.2.jar",
+                      "size":  7368421,
+                      "sha256":  "8a1f4a53c82eed2cd91803cc32dc30fa34a2920d11d96af0c92864dea4c5deb8"
+                  },
+                  {
+                      "path":  "mods/CobblemonMoveDex-1.2.jar",
+                      "size":  51113,
+                      "sha256":  "15bfe223d33b80627a2d6daad60ba1d6e847dd15c0d6df6324889f753976bea9"
+                  },
+                  {
+                      "path":  "mods/CobblemonMoveInspector-fabric-1.3.1.jar",
+                      "size":  29020,
+                      "sha256":  "b217ead609dac56f81cdb2ec0d56a0e6e4a3281e3f95831f621a7083bee01c41"
+                  },
+                  {
+                      "path":  "mods/cobblemonraiddens-fabric-0.13.5+1.21.1.jar",
+                      "size":  2780291,
+                      "sha256":  "d4adbdc89f7b94111cfdb8506a0c123762abaabdfdf4b4e40027bc735146bd6d"
+                  },
+                  {
+                      "path":  "mods/cobblemonresearchtasks-2.0.jar",
+                      "size":  1345922,
+                      "sha256":  "32f59c17b9941de43547d0d042d665a83fdfdbe1c09b6d52db1a1284cd487fc8"
+                  },
+                  {
+                      "path":  "mods/cobblemonRIzetweaks-1.2.3.jar",
+                      "size":  88251,
+                      "sha256":  "6765f53bc54b2a4827b2efb7bb463adcf79a67b5de76bfb89be13590d1657266"
+                  },
+                  {
+                      "path":  "mods/CobblemonSizeVariationFabric-1.4.0+1.7.0.jar",
+                      "size":  97158,
+                      "sha256":  "2bad8880081c07ad2fcb68cca6fb0904e6887fe7286ada759ec0023698ebb8d6"
+                  },
+                  {
+                      "path":  "mods/CobblemonTrialsEdition-fabric-3.0.1.jar",
+                      "size":  528867,
+                      "sha256":  "67615704ec847d09434252e65daadecba59f98312af7ecc78d6cadaa10dc0b5e"
+                  },
+                  {
+                      "path":  "mods/cobblemon-ui-tweaks-1.0.7.jar",
+                      "size":  64439,
+                      "sha256":  "ed107e2486b1e9c0f9fbb4f172f9213faf0b65dcd9320a856391f1d8917626d2"
+                  },
+                  {
+                      "path":  "mods/Cobblemon-Utility+-fabric-1.8.0.jar",
+                      "size":  180270,
+                      "sha256":  "4533822d90dd738d73d61f467448de53ab77f823e906f1d94fccd9cb5d4cbf9f"
+                  },
+                  {
+                      "path":  "mods/cobblenav-fabric-2.4.2.jar",
+                      "size":  1146123,
+                      "sha256":  "ed8bd66e590e4716b8ff327835a646214129ef477c9c526c57df3c04e0b266f9"
+                  },
+                  {
+                      "path":  "mods/Cobblepedia-Fabric-0.7.1.jar",
+                      "size":  8276577,
+                      "sha256":  "01b4bd3c1caffcb82aa509515bb21d84adffebed0ba2d4deadfa675c06768294"
+                  },
+                  {
+                      "path":  "mods/cobblestats-fabric-2.0.0+1.21.1.jar",
+                      "size":  110834,
+                      "sha256":  "9ea6784c1382a8b641a9416d6bfe9d62f95a53eccf1cfce4e7f9c31c7dee780f"
+                  },
+                  {
+                      "path":  "mods/CobbleThemes-1.0.0.jar",
+                      "size":  174204764,
+                      "sha256":  "d26270917e0e382a46789adb5032e13570e4e2333d05ca73f946ce79a48989fd",
+                      "url":  "https://cdn.modrinth.com/data/PAO12Ixe/versions/sFcPGEvh/CobbleThemes-1.0.0.jar"
+                  },
+                  {
+                      "path":  "mods/CobbleverseBadges-1.3.jar",
+                      "size":  137015,
+                      "sha256":  "d215d075d4ae80a4ed5e20cb5caf442bb3f3607d2a41dc134ebad035f6a8da77"
+                  },
+                  {
                       "path":  "mods/Cobbreeding-fabric-2.4.1.jar",
                       "size":  477771,
                       "sha256":  "25c512ea59891c5873e54c4606e71324314017eb9233d670ae23d0f12fb9f63d"
+                  },
+                  {
+                      "path":  "mods/comforts-fabric-9.0.5+1.21.1.jar",
+                      "size":  914494,
+                      "sha256":  "73ff17028967a2e30731ea79aee2e18dd8e2d59a5dcd075facd6491cae1b2231"
+                  },
+                  {
+                      "path":  "mods/configurable-3.5.3+1.21.1-fabric.jar",
+                      "size":  545065,
+                      "sha256":  "d19d23c1acfc004782bd15c7282a6b7e4d462fab5c1882f73e239e1f921be60d"
+                  },
+                  {
+                      "path":  "mods/continuity-3.0.0+1.21.jar",
+                      "size":  1014044,
+                      "sha256":  "99fd46b834874d167ea2349a9a72947cbfa7192f927aa99bbeb4b0637aa208d4"
+                  },
+                  {
+                      "path":  "mods/Controlling-fabric-1.21.1-19.0.5.jar",
+                      "size":  83679,
+                      "sha256":  "c0150c5bfbc77f27b92f24a5a9c2edc462eba8c8f912635757c5deb3a0a93f8d"
+                  },
+                  {
+                      "path":  "mods/counter-fabric-1.8.4-1.9.5.jar",
+                      "size":  167321,
+                      "sha256":  "9fa081195af1bd161e6f7b65964cf308e1f98154095cfb9b554f122ed6c18dd6"
+                  },
+                  {
+                      "path":  "mods/craftingtweaks-fabric-1.21.1-21.1.5.jar",
+                      "size":  247914,
+                      "sha256":  "2c4aec04433ac4da2e2e71d164a33d5435eda98a5c400aacdb91ffe736e6426e"
+                  },
+                  {
+                      "path":  "mods/cri-fabric-1.10.1.jar",
+                      "size":  1128973,
+                      "sha256":  "1458b229741c00966432e429a8bdbded856102b9aa698db743d71152da4e5ee4"
+                  },
+                  {
+                      "path":  "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+                      "size":  217532,
+                      "sha256":  "f66b13835282603bd6f8902faa5142e1311bb6393496b04a5df7008415b2fdf8"
+                  },
+                  {
+                      "path":  "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
+                      "size":  863362,
+                      "sha256":  "633a77711f650dbf0bd071a43c086b7946d6e117b28ac1a414d038ea7b339f7c"
+                  },
+                  {
+                      "path":  "mods/enchdesc-fabric-1.21.1-21.1.11.jar",
+                      "size":  84229,
+                      "sha256":  "fbcfb017a4c533f7e5b47a20f44d3ce50e381e5316d82a9afe733d77501b73a8"
+                  },
+                  {
+                      "path":  "mods/entity_model_features-3.3.12-1.21-fabric.jar",
+                      "size":  653743,
+                      "sha256":  "d089852c2b554165568ac786047a45efdc0f1141c607eca03f9e7e7e66524022"
+                  },
+                  {
+                      "path":  "mods/entity_texture_features-7.2.7-1.21-fabric.jar",
+                      "size":  805015,
+                      "sha256":  "c03bfc500223543f0b6759adb676fc48b1e7359b3f6ae0fe40ebe44b94278994"
+                  },
+                  {
+                      "path":  "mods/entityculling-fabric-1.12.1-mc1.21.1.jar",
+                      "size":  1533262,
+                      "sha256":  "6633d4bd692ac9bc4db26547abe31004ee06ff7f0fb99dcff60f34cf610e9779"
                   },
                   {
                       "path":  "mods/fabric-api-0.116.18+1.21.1.jar",
@@ -38,9 +334,149 @@
                       "sha256":  "fbdbf5286ab9d65fedb49e6e01c15e338ae303eb7b9d8c7423d0a9bcfe526ef9"
                   },
                   {
+                      "path":  "mods/fallingleaves-1.17.1+1.21.1.jar",
+                      "size":  170056,
+                      "sha256":  "67e2071d6c25e2638573e6ee91a146b77e38d77edddbb26f45006ab878ebca77"
+                  },
+                  {
+                      "path":  "mods/ferritecore-7.0.3-fabric.jar",
+                      "size":  123450,
+                      "sha256":  "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2"
+                  },
+                  {
+                      "path":  "mods/fightorflight-fabric-0.11.3.jar",
+                      "size":  1481485,
+                      "sha256":  "36c0ae8c84a6f9980bd28e7088d3db66069ba3f4556bf6f38d975625f7eae1ab"
+                  },
+                  {
                       "path":  "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
                       "size":  633065,
                       "sha256":  "2e3a8f0e3bda85a7d722720e7ce879cbd9d028d9395c6fc224d329b3c982d9b1"
+                  },
+                  {
+                      "path":  "mods/fusion-1.3.16-fabric-mc1.21.jar",
+                      "size":  913396,
+                      "sha256":  "64cadd6b37f3376ce986b6dbedf6dbf9b55b08d77b396c24ada277d8f7cbd06f"
+                  },
+                  {
+                      "path":  "mods/geckolib-fabric-1.21.1-4.9.3.jar",
+                      "size":  664463,
+                      "sha256":  "70186c70660e8de6c58f5b28625f71ae9e80eb0ad81b5d47b62fd5809bef2ee0"
+                  },
+                  {
+                      "path":  "mods/handcrafted-fabric-1.21.1-4.0.3.jar",
+                      "size":  7127377,
+                      "sha256":  "9609c27e2eeaed4c633ade2d68ad980cfbed0442a10239846a67e9c62bc1b230"
+                  },
+                  {
+                      "path":  "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+                      "size":  342235,
+                      "sha256":  "9c391f0864caf9083cac98e44b1ab6235e45fbf340efda5ba75e0a21929d05d5"
+                  },
+                  {
+                      "path":  "mods/InventoryProfilesNext-fabric-1.21.1-2.2.6.jar",
+                      "size":  1331935,
+                      "sha256":  "b69ac6f98e99042d6edd755242bf76d35eea4342559d2b1d88160e556c629177"
+                  },
+                  {
+                      "path":  "mods/InvMove-1.21-0.8.8-Fabric.jar",
+                      "size":  123324,
+                      "sha256":  "ef421b43556464888df4dce338d98b44f28639b7e65d53a4589f1c0c4b10d2df"
+                  },
+                  {
+                      "path":  "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+                      "size":  2791343,
+                      "sha256":  "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff"
+                  },
+                  {
+                      "path":  "mods/Jade-1.21.1-Fabric-15.10.2.jar",
+                      "size":  739001,
+                      "sha256":  "51f57ee9f6eeffce9cbf9abe0c68c23105c6ffa7215a3b75240117799d897398"
+                  },
+                  {
+                      "path":  "mods/lambdynamiclights-4.8.6+1.21.1.jar",
+                      "size":  2003954,
+                      "sha256":  "add1bc72fcda8db17fc798f79cfbd781038bf6cac808a473521fa76e38de7b6c"
+                  },
+                  {
+                      "path":  "mods/libIPN-fabric-1.21.1-6.6.3.jar",
+                      "size":  636114,
+                      "sha256":  "e26e788c5c3542353c0c45fba231e9208a01b182d890815c22df40a1946b903e"
+                  },
+                  {
+                      "path":  "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+                      "size":  797454,
+                      "sha256":  "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa"
+                  },
+                  {
+                      "path":  "mods/lithostitched-1.8.1-fabric-21.1.jar",
+                      "size":  1015426,
+                      "sha256":  "04980f7e667032fc89c61c4c264565c1564b2808c57da52dcfe427fea1fee1d1"
+                  },
+                  {
+                      "path":  "mods/lootr-fabric-1.21.1-1.11.38.127.jar",
+                      "size":  1111591,
+                      "sha256":  "2b33fa73a28c14f0983459c165e8c7b491cd1d798c947b967207f66194fb531d"
+                  },
+                  {
+                      "path":  "mods/lootrmon-fabric-1.21.1-0.0.0.3.jar",
+                      "size":  107470,
+                      "sha256":  "b00c1164518dc57759dab617dde8ac3a1ed8c88fe7c1ba3fc0a3729091c21fe5"
+                  },
+                  {
+                      "path":  "mods/LumyREI-1.1.3.jar",
+                      "size":  66283,
+                      "sha256":  "e6ac62bb3a858af78948397b0310efb281b911f4cda31392c989c9cdaf9ed4b1"
+                  },
+                  {
+                      "path":  "mods/mega_showdown-fabric-1.3.3+1.8.4+1.21.1-release.jar",
+                      "size":  20262744,
+                      "sha256":  "b1062efe2e5bc0261dabf9a39d1f0f9b88058042120eacc9f91ccea6cbe9d4da"
+                  },
+                  {
+                      "path":  "mods/moar-concrete-1.3.1.jar",
+                      "size":  777538,
+                      "sha256":  "0e6e7b95b55ca13a50233743ba008a5285f4abf4cca7642bda40b27145f4f43f"
+                  },
+                  {
+                      "path":  "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
+                      "size":  471258,
+                      "sha256":  "3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c"
+                  },
+                  {
+                      "path":  "mods/modmenu-11.0.5.jar",
+                      "size":  975846,
+                      "sha256":  "afa55fe4e7c48560126dbe654fa9647f141bc6ffd3ce35525b65dd65d88251b5"
+                  },
+                  {
+                      "path":  "mods/MoreCobblemonTweaks-fabric-1.3.6.jar",
+                      "size":  138044,
+                      "sha256":  "5beac508ab5b873d51496b31957a84c347df503b95abbb9b30a4368b2120658b"
+                  },
+                  {
+                      "path":  "mods/moreculling-fabric-1.21.1-1.0.11.jar",
+                      "size":  333742,
+                      "sha256":  "a011424fffad3780b7f7480697f8c81aa513a7622d202ea95d852de3efdb06bc"
+                  },
+                  {
+                      "path":  "mods/MouseTweaks-fabric-mc1.21-2.26.jar",
+                      "size":  75984,
+                      "sha256":  "3e9fa4800fafef616fbf1545d62f5898f55c83fbd4126ce2b48b5e0077243fc0"
+                  },
+                  {
+                      "path":  "mods/neruina-3.3.5+1.21.1-fabric.jar",
+                      "size":  860240,
+                      "sha256":  "85e4fe58182f291eca901907913c1e735681a9ba4a82318900a3db77c828e3c5"
+                  },
+                  {
+                      "path":  "mods/notenoughanimations-fabric-1.12.7-mc1.21.1.jar",
+                      "size":  1876209,
+                      "sha256":  "bb80a203642110f110188cca5de0700a04c9004238b58594f3b43394283180c5"
+                  },
+                  {
+                      "path":  "mods/notenoughcrashes-fabric-4.4.9+1.21.1.jar",
+                      "size":  601087,
+                      "sha256":  "1a3a0ec9e7bb60f9c15938ca4287beaf5e49e81183ac273d1a02d734aa327a74"
                   },
                   {
                       "path":  "mods/open-parties-and-claims-fabric-1.21.1-0.33.0.jar",
@@ -48,14 +484,224 @@
                       "sha256":  "3035a8d59e537db9beb7ca2f3a3d0e4e43e4561e01e40d59ae694334b9ad6d42"
                   },
                   {
+                      "path":  "mods/os-cobblemon-library-fabric-1.5.2.jar",
+                      "size":  84850,
+                      "sha256":  "1cf0b5f2fdd8661f0d8532641727b1f7d89bd5e379d7f6fe78152ac70217d1a3"
+                  },
+                  {
+                      "path":  "mods/owo-lib-0.12.15.4+1.21.jar",
+                      "size":  1183559,
+                      "sha256":  "825180ce17bc012fb450653b14df9f32479dcdd073fc3f133bb47462f5a63cec"
+                  },
+                  {
+                      "path":  "mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+                      "size":  46623,
+                      "sha256":  "2979a8a3f44e5d5df4f9f6315d18c220f3debf736bb8a2c2740acdfb13bd820f"
+                  },
+                  {
+                      "path":  "mods/particlerain-4.0.3+1.21.1-fabric.jar",
+                      "size":  627175,
+                      "sha256":  "e4fdb1a0cd3d408d860c6e3b6aba1bc066f42f66d78ec32dbb492e66839e5e8c"
+                  },
+                  {
+                      "path":  "mods/PastureLoot-fabric-2.0.0+1.21.1.jar",
+                      "size":  486720,
+                      "sha256":  "e99f9cea621371b1473f0bb4dbe4163c8b5df4f7e37dbb8362b83645b995f481"
+                  },
+                  {
+                      "path":  "mods/Patchouli-1.21.1-92-FABRIC.jar",
+                      "size":  860967,
+                      "sha256":  "78cb597a26e07da08acd6ad1c8df729eed15552079efd5dbf60fc153310ed246"
+                  },
+                  {
+                      "path":  "mods/pickaxeminigame-2.1.5.jar",
+                      "size":  3438159,
+                      "sha256":  "c0aaa5a5a03bf007a4921fb5978e7c28a40eacb101cf1b474c0af95fa004a969"
+                  },
+                  {
+                      "path":  "mods/Ping-Wheel-1.12.2-fabric-1.21.1.jar",
+                      "size":  152703,
+                      "sha256":  "9ba63ca5f33c86d0ce3aec2b04fafcc2fbcb8e705e46a7be20ff66382331c3e3"
+                  },
+                  {
+                      "path":  "mods/placeholder-api-2.4.2+1.21.jar",
+                      "size":  232325,
+                      "sha256":  "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443"
+                  },
+                  {
+                      "path":  "mods/Platform-fabric-1.21.1-1.4.2.jar",
+                      "size":  837643,
+                      "sha256":  "77dbfbdb7cbb661f5187f7941f4ffc9657daf8676e252996b7980650aaf5100a"
+                  },
+                  {
+                      "path":  "mods/pokeblocks-1.4.0-1.21.1.jar",
+                      "size":  1606467,
+                      "sha256":  "c113f9e61a7bef35c3bacc57651a7508f3f07c20218b51eade31766899f1176d"
+                  },
+                  {
+                      "path":  "mods/PresenceFootsteps-1.11.0+1.21.jar",
+                      "size":  5689995,
+                      "sha256":  "b1dc4bee6afd91376e1264e587c9648c5951df035e5409a9c3604af04a4299f6"
+                  },
+                  {
+                      "path":  "mods/prickle-fabric-1.21.1-21.1.11.jar",
+                      "size":  87229,
+                      "sha256":  "d6d639078aecb72770f287d8253e4634114e2536ac9a2ad6ec5f442eb27dd07f"
+                  },
+                  {
+                      "path":  "mods/rad-gyms-fabric-0.5.2.jar",
+                      "size":  1709782,
+                      "sha256":  "fe78bc418c57b7932f2943a824ad94f2d3e767c7880bdcfb5cc5fef5f796adf2"
+                  },
+                  {
+                      "path":  "mods/rctapi-fabric-1.21.1-0.16.2-beta.jar",
+                      "size":  267864,
+                      "sha256":  "02534113700d1ddfcdd1c1b00fdf42637413804773f8e67437a823150809bd15"
+                  },
+                  {
+                      "path":  "mods/rctmod-fabric-1.21.1-0.19.2-beta.jar",
+                      "size":  6807725,
+                      "sha256":  "2e3d2c61012900fcf5a957e29676269958facca593debc7a9e095138546acb0a"
+                  },
+                  {
+                      "path":  "mods/rechiseled-1.2.6-fabric-mc1.21.jar",
+                      "size":  11951835,
+                      "sha256":  "f3a6eb838abe405c056226ad9b1d7a2778633dffc0c22ac81c19f17e0d27083d"
+                  },
+                  {
+                      "path":  "mods/reeses-sodium-options-fabric-2.2.4+mc1.21.1.jar",
+                      "size":  257229,
+                      "sha256":  "97dafa514cbecf3a32616209c7286a49673a108d84413493abc84fd5808c3c10"
+                  },
+                  {
+                      "path":  "mods/regions-unexplored-0.6.3-fabric-21.1.jar",
+                      "size":  6286344,
+                      "sha256":  "d7a4ffa49a6b0a9125879a5f3d7630fe0d8f73633565a4d7ebdb9cee430d0338"
+                  },
+                  {
+                      "path":  "mods/resourcefullib-fabric-1.21-3.0.12.jar",
+                      "size":  485586,
+                      "sha256":  "93064c5aff85bf5e6385470f311fd1c7de172f58b02fefb1d2920db76f8cd8b5"
+                  },
+                  {
+                      "path":  "mods/RoughlyEnoughItems-16.0.799-fabric.jar",
+                      "size":  2451799,
+                      "sha256":  "098c840780940010f2ba48cb758b77c1b991e69ab3fbec8725af099351653c9d"
+                  },
+                  {
+                      "path":  "mods/rustlingspots-fabric-6.0.jar",
+                      "size":  812484,
+                      "sha256":  "683beace538ac53cd1571851dd75cc79065e7ed6621aafe33504ec9625967641"
+                  },
+                  {
+                      "path":  "mods/Searchables-fabric-1.21.1-1.0.2.jar",
+                      "size":  79531,
+                      "sha256":  "0b58a40a41db4a4af4ef84475b0ea330be3b18fdcac2eca68ede46d9f4df3d76"
+                  },
+                  {
+                      "path":  "mods/shulkerboxtooltip-fabric-5.1.9+1.21.1.jar",
+                      "size":  379091,
+                      "sha256":  "5f9235d61d8c6e226e7caf21c2ca1b900964a7c79f713d153fb1f5e76c9051c4"
+                  },
+                  {
+                      "path":  "mods/SimpleTMs-fabric-2.3.3.jar",
+                      "size":  821382,
+                      "sha256":  "c5baa07f405433f62218fc3916360d4cda37558d01d493df7a618ac7d78d22c1"
+                  },
+                  {
+                      "path":  "mods/sodium-extra-fabric-0.9.3+mc1.21.1.jar",
+                      "size":  469925,
+                      "sha256":  "c99dfbfe2fe310aa43b322f784e3d314f574f85ba1c87dc932dbfa68f349bac1"
+                  },
+                  {
+                      "path":  "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
+                      "size":  1574609,
+                      "sha256":  "3d43c14985a4deb19c654aad3393b454cf57e1ebcbba86c4ae6a98dfc60eca2d"
+                  },
+                  {
+                      "path":  "mods/sophisticatedbackpacks-1.21.1-3.23.4.3.106.jar",
+                      "size":  988478,
+                      "sha256":  "2c099bfd5dc02ace6e73ffd9259940b0597cd4da7216a53a2c60c6732900d6aa"
+                  },
+                  {
+                      "path":  "mods/sophisticatedcore-1.21.1-1.2.9.21.168.jar",
+                      "size":  2996065,
+                      "sha256":  "3c71a04d5b03cdf9d9fe50e71849fdf11291dd1fab149621e35688ef6e516054"
+                  },
+                  {
+                      "path":  "mods/sophisticatedstorage-1.21.1-1.3.7.9.139.jar",
+                      "size":  1670672,
+                      "sha256":  "0dbaf1ff069c33a8c4738518d983d1cab0cdca6871a6c7b7dc5727c531eca215"
+                  },
+                  {
+                      "path":  "mods/sound-physics-remastered-fabric-1.21.1-1.5.2.jar",
+                      "size":  205305,
+                      "sha256":  "ace731943db3a02c375e401d18bab3756be4582015066643db9b4a9dead87fbb"
+                  },
+                  {
+                      "path":  "mods/supermartijn642configlib-1.1.8-fabric-mc1.21.jar",
+                      "size":  206993,
+                      "sha256":  "63a29f2acf4be2c5ca89a81a046c1100111ad2865d9638f638e27ca161e7211c"
+                  },
+                  {
+                      "path":  "mods/supermartijn642corelib-1.1.26a-fabric-mc1.21.jar",
+                      "size":  653121,
+                      "sha256":  "e7cd1e794a8e81c95024608751f1a37ca95cc28dce252a377a24190ab14935df"
+                  },
+                  {
+                      "path":  "mods/timcore-fabric-1.8.4-1.38.0.jar",
+                      "size":  345296,
+                      "sha256":  "c274b5d836b439b6de1969bc33a0ef91c28d4374c3144085558967d8ea446655"
+                  },
+                  {
+                      "path":  "mods/toms_storage_fabric-1.21-2.4.2.jar",
+                      "size":  1971384,
+                      "sha256":  "a5e806feef6f538ecaf030dd812d0f7d377188b7673697af08c671b0c500311e"
+                  },
+                  {
+                      "path":  "mods/VanillaBackport-fabric-1.21.1-1.2.2.jar",
+                      "size":  63988749,
+                      "sha256":  "e0f73c72ac1ce16bcde2bd7351fb45c7087e9d48797426c3bed842e5e3e73f70"
+                  },
+                  {
                       "path":  "mods/veltamon-1.0.0.jar",
                       "size":  32232,
                       "sha256":  "706b871da1f351984c704875780cbdf287e501285dba047f38a578057224143f"
                   },
                   {
+                      "path":  "mods/voicechat-fabric-1.21.1-2.5.27.jar",
+                      "size":  6596289,
+                      "sha256":  "9e0fb537a915e94a96e8318195bd91e3e2156382ecc1fa7d873e774c60496a9a"
+                  },
+                  {
                       "path":  "mods/waystones-fabric-1.21.1-21.1.47.jar",
                       "size":  1284666,
                       "sha256":  "382da289e85010fbed4d309d5c6a2fc7655fd85209867181e905d87c2812efbb"
+                  },
+                  {
+                      "path":  "mods/wild_battle_api-fabric-1.1.2.jar",
+                      "size":  253029,
+                      "sha256":  "c25fee08e90ed8d28d2a0051f892bae28e1d6d8522c523131bd7dcbef9bcd0a8"
+                  },
+                  {
+                      "path":  "mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
+                      "size":  2234556,
+                      "sha256":  "86bdc4282a73ed55e6a4903a7ba65940a6aed20404f7ab7c96f8d94078accd1b"
+                  },
+                  {
+                      "path":  "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+                      "size":  1456162,
+                      "sha256":  "3e8211e02681f8bc17e1a066b3fcffddfa969cff03f48a5400016f587ba5f8f2"
+                  },
+                  {
+                      "path":  "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+                      "size":  1131265,
+                      "sha256":  "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1"
+                  },
+                  {
+                      "path":  "mods/zoomify-2.15.2+1.21.1.jar",
+                      "size":  872937,
+                      "sha256":  "6c317987df28922e227ab3ac4e39090460d99b965bcb9c8da8f9a4493b705d00"
                   }
               ]
 }
