@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-25T14:46:51Z",
+    "generatedAt":  "2026-12-26T13:17:21Z",
     "files":  [
                   {
                       "path":  "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
@@ -55,11 +55,6 @@
                       "path":  "mods/cobbledex-rei-emi-jei-fabric-2.32.18.jar",
                       "size":  8966384,
                       "sha256":  "781cfe358047ac45c0215799d55cf83e35f5f0c78a90efe502582e5b2f7967c4"
-                  },
-                  {
-                      "path":  "mods/CobbleDollars-fabric-2.0.0+Beta-5.1+1.21.1.jar",
-                      "size":  369528,
-                      "sha256":  "5d8690980ecc79b5f33005dd274d148d0b9b7713ff5e8223c7011aa8bb08401a"
                   },
                   {
                       "path":  "mods/CobbleFurnies-fabric-1.2.jar",
@@ -375,8 +370,8 @@
                   },
                   {
                       "path":  "mods/veltamon-1.0.0.jar",
-                      "size":  161900,
-                      "sha256":  "c19c2964bdc0501ad9f42fb5babb0a9aba311888b4e0846fd93df66a9dbded64"
+                      "size":  219289,
+                      "sha256":  "8a9635673f0f0d1d909a91afba07d94a2ace610ca51407146f3982a55b354127"
                   },
                   {
                       "path":  "mods/voicechat-fabric-1.21.1-2.5.27.jar",
