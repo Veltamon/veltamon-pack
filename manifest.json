@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-26T13:17:21Z",
+    "generatedAt":  "2026-12-26T13:53:18Z",
     "files":  [
                   {
                       "path":  "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
@@ -370,8 +370,8 @@
                   },
                   {
                       "path":  "mods/veltamon-1.0.0.jar",
-                      "size":  219289,
-                      "sha256":  "8a9635673f0f0d1d909a91afba07d94a2ace610ca51407146f3982a55b354127"
+                      "size":  222576,
+                      "sha256":  "55c7a31fb557a8887279efbd0ce04e2ac683b3e4b1503b61d4556ad42f937bde"
                   },
                   {
                       "path":  "mods/voicechat-fabric-1.21.1-2.5.27.jar",
