@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-29T19:25:33Z",
+    "generatedAt":  "2026-12-29T19:44:46Z",
     "files":  [
                   {
                       "path":  "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
@@ -52,34 +52,14 @@
                       "sha256":  "34a4131de8398b783403941b90789b3711f90999b1268efa6df6fe836c7d72ce"
                   },
                   {
-                      "path":  "mods/cobbledex-rei-emi-jei-fabric-2.32.18.jar",
-                      "size":  8966384,
-                      "sha256":  "781cfe358047ac45c0215799d55cf83e35f5f0c78a90efe502582e5b2f7967c4"
-                  },
-                  {
                       "path":  "mods/CobbleFurnies-fabric-1.2.jar",
                       "size":  2337235,
                       "sha256":  "c1230a58ca2369b973bfade68a0ffcac86ffcbf9dd2a845999ed8c5348bfef93"
                   },
                   {
-                      "path":  "mods/cobbleloots-fabric-1.21.1-2.5.0-alpha.3.jar",
-                      "size":  327640,
-                      "sha256":  "260b42fe2b69abaeb732a2004a62071824b646e830bb3b56f3666a6631d8cd67"
-                  },
-                  {
                       "path":  "mods/cobblemon_party_extras-fabric-1.8.15.jar",
                       "size":  394695,
                       "sha256":  "02cb7394ea15e2bc3e303d077e156ff9daafa28cfbb242bad7958d62771a6af2"
-                  },
-                  {
-                      "path":  "mods/cobblemon-additions-4.1.6.jar",
-                      "size":  1961229,
-                      "sha256":  "c40eeee13943aa3b2ed532a25de5b55f5db4c76222e2a61c98d0bc35c028357d"
-                  },
-                  {
-                      "path":  "mods/cobblemonarmory-1.5.4-fabric-1.21.1.jar",
-                      "size":  920690,
-                      "sha256":  "657e684836dc2aea6a947706a0b12eb94a99d07c1023099797d96ad12806577d"
                   },
                   {
                       "path":  "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
@@ -229,16 +209,6 @@
                       "sha256":  "2b33fa73a28c14f0983459c165e8c7b491cd1d798c947b967207f66194fb531d"
                   },
                   {
-                      "path":  "mods/lootrmon-fabric-1.21.1-0.0.0.3.jar",
-                      "size":  107470,
-                      "sha256":  "b00c1164518dc57759dab617dde8ac3a1ed8c88fe7c1ba3fc0a3729091c21fe5"
-                  },
-                  {
-                      "path":  "mods/LumyREI-1.1.3.jar",
-                      "size":  66283,
-                      "sha256":  "e6ac62bb3a858af78948397b0310efb281b911f4cda31392c989c9cdaf9ed4b1"
-                  },
-                  {
                       "path":  "mods/mega_showdown-fabric-1.3.3+1.8.4+1.21.1-release.jar",
                       "size":  20262744,
                       "sha256":  "b1062efe2e5bc0261dabf9a39d1f0f9b88058042120eacc9f91ccea6cbe9d4da"
@@ -314,11 +284,6 @@
                       "sha256":  "d7a4ffa49a6b0a9125879a5f3d7630fe0d8f73633565a4d7ebdb9cee430d0338"
                   },
                   {
-                      "path":  "mods/RoughlyEnoughItems-16.0.799-fabric.jar",
-                      "size":  2451799,
-                      "sha256":  "098c840780940010f2ba48cb758b77c1b991e69ab3fbec8725af099351653c9d"
-                  },
-                  {
                       "path":  "mods/Searchables-fabric-1.21.1-1.0.2.jar",
                       "size":  79531,
                       "sha256":  "0b58a40a41db4a4af4ef84475b0ea330be3b18fdcac2eca68ede46d9f4df3d76"
@@ -369,9 +334,9 @@
                       "sha256":  "c274b5d836b439b6de1969bc33a0ef91c28d4374c3144085558967d8ea446655"
                   },
                   {
-                      "path":  "mods/veltamon-1.10.2.jar",
-                      "size":  2174165,
-                      "sha256":  "804ffe483d72290128034c0bb240fb693e98aae62522f5f6ce47a5430c08775a"
+                      "path":  "mods/veltamon-1.10.3.jar",
+                      "size":  2174539,
+                      "sha256":  "42c0b8b8ba02465ce498df55a61bd73e52b19fd39dcf53ecfa59b0a2cb1e8d0c"
                   },
                   {
                       "path":  "mods/voicechat-fabric-1.21.1-2.5.27.jar",
