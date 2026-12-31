@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-31T08:16:25Z",
+    "generatedAt":  "2026-12-31T13:05:27Z",
     "files":  [
                   {
                       "path":  "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
@@ -92,11 +92,6 @@
                       "path":  "mods/CobbleverseBadges-1.3.jar",
                       "size":  137015,
                       "sha256":  "d215d075d4ae80a4ed5e20cb5caf442bb3f3607d2a41dc134ebad035f6a8da77"
-                  },
-                  {
-                      "path":  "mods/Cobbreeding-fabric-2.4.1.jar",
-                      "size":  477771,
-                      "sha256":  "25c512ea59891c5873e54c4606e71324314017eb9233d670ae23d0f12fb9f63d"
                   },
                   {
                       "path":  "mods/configurable-3.5.3+1.21.1-fabric.jar",
@@ -259,11 +254,6 @@
                       "sha256":  "e4fdb1a0cd3d408d860c6e3b6aba1bc066f42f66d78ec32dbb492e66839e5e8c"
                   },
                   {
-                      "path":  "mods/PastureLoot-fabric-2.0.0+1.21.1.jar",
-                      "size":  486720,
-                      "sha256":  "e99f9cea621371b1473f0bb4dbe4163c8b5df4f7e37dbb8362b83645b995f481"
-                  },
-                  {
                       "path":  "mods/pokeblocks-1.4.0-1.21.1.jar",
                       "size":  1606467,
                       "sha256":  "c113f9e61a7bef35c3bacc57651a7508f3f07c20218b51eade31766899f1176d"
@@ -334,9 +324,9 @@
                       "sha256":  "c274b5d836b439b6de1969bc33a0ef91c28d4374c3144085558967d8ea446655"
                   },
                   {
-                      "path":  "mods/veltamon-1.18.0.jar",
-                      "size":  9424116,
-                      "sha256":  "d2854768a5fd6a9fc1e15a68c3ceeea57b0ab3ade5ef03904911731481b59e14"
+                      "path":  "mods/veltamon-1.19.0.jar",
+                      "size":  9608416,
+                      "sha256":  "57b9e67d46110ed63f706e78cec477d22702f416adf482bab350b456749cf253"
                   },
                   {
                       "path":  "mods/voicechat-fabric-1.21.1-2.5.27.jar",
